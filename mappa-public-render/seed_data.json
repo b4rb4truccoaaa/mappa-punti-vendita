@@ -131,7 +131,7 @@
   },
   {
     "brand": "Basko",
-    "store_name": "Default Business Hour",
+    "store_name": "Orario di Lavoro BASKO",
     "province_code": "BR",
     "province_name": "Brindisi",
     "address": "28800;72000;",
@@ -164,7 +164,7 @@
     "store_name": "Basko",
     "province_code": "FC",
     "province_name": "Forlì-Cesena",
-    "address": "28800;72000;",
+    "address": "28800;61200;",
     "postal_code": "28800",
     "source_url": "https://www.basko.it/supermercati",
     "status": "active"
@@ -1294,16 +1294,6 @@
     "store_name": "Carrefour",
     "province_code": "AL",
     "province_name": "Alessandria",
-    "address": "/volantino/supermercato-carrefour-express-san-benedetto-val-di-sambro-via-autostazione-7-frazione-pian-del-voglio/3728",
-    "postal_code": "15067",
-    "source_url": "https://www.carrefour.it/punti-vendita",
-    "status": "active"
-  },
-  {
-    "brand": "Carrefour",
-    "store_name": "Carrefour",
-    "province_code": "AL",
-    "province_name": "Alessandria",
     "address": "/volantino/supermercato-carrefour-express-ticineto-via-cesare-battisti-11/5145",
     "postal_code": "15040",
     "source_url": "https://www.carrefour.it/punti-vendita",
@@ -2346,6 +2336,16 @@
     "province_name": "Chieti",
     "address": "/volantino/supermercato-carrefour-express-atessa-via-saletti-32/4569",
     "postal_code": "66041",
+    "source_url": "https://www.carrefour.it/punti-vendita",
+    "status": "active"
+  },
+  {
+    "brand": "Carrefour",
+    "store_name": "Carrefour",
+    "province_code": "CH",
+    "province_name": "Chieti",
+    "address": "/volantino/supermercato-carrefour-express-san-benedetto-val-di-sambro-via-autostazione-7-frazione-pian-del-voglio/3728",
+    "postal_code": "66100",
     "source_url": "https://www.carrefour.it/punti-vendita",
     "status": "active"
   },
@@ -10691,6 +10691,16 @@
   },
   {
     "brand": "Eurospin",
+    "store_name": "Predazzo - Via Fiamme Gialle",
+    "province_code": "CA",
+    "province_name": "Cagliari",
+    "address": "Via Fiamme Gialle, 38037 Predazzo (Trento)",
+    "postal_code": "38037",
+    "source_url": "https://www.eurospin.it/punti-vendita/",
+    "status": "active"
+  },
+  {
+    "brand": "Eurospin",
     "store_name": "Massafra - viale Pasolini",
     "province_code": "CA",
     "province_name": "Cagliari",
@@ -10706,6 +10716,16 @@
     "province_name": "Campobasso",
     "address": "Viale Michelangelo, n. 390, 95145 Palermo (Palermo)",
     "postal_code": "95145",
+    "source_url": "https://www.eurospin.it/punti-vendita/",
+    "status": "active"
+  },
+  {
+    "brand": "Eurospin",
+    "store_name": "Carini - S.S. 113",
+    "province_code": "CE",
+    "province_name": "Caserta",
+    "address": "S.S. 113, 90044 Carini (Palermo)",
+    "postal_code": "90044",
     "source_url": "https://www.eurospin.it/punti-vendita/",
     "status": "active"
   },
@@ -11136,6 +11156,16 @@
     "province_name": "Forlì-Cesena",
     "address": "Via Adige ang.via Ticino, 73020 Cursi (Lecce)",
     "postal_code": "73020",
+    "source_url": "https://www.eurospin.it/punti-vendita/",
+    "status": "active"
+  },
+  {
+    "brand": "Eurospin",
+    "store_name": "San Salvo - Via Alcide De Gasperi",
+    "province_code": "FC",
+    "province_name": "Forlì-Cesena",
+    "address": "Via Alcide De Gasperi, 66050 San Salvo (Chieti)",
+    "postal_code": "66050",
     "source_url": "https://www.eurospin.it/punti-vendita/",
     "status": "active"
   },
@@ -13246,6 +13276,16 @@
     "province_name": "Forlì-Cesena",
     "address": "Via dell'Indipendenza, 27, 80026 Casoria (Napoli)",
     "postal_code": "80026",
+    "source_url": "https://www.eurospin.it/punti-vendita/",
+    "status": "active"
+  },
+  {
+    "brand": "Eurospin",
+    "store_name": "Urbania - Via della Badia",
+    "province_code": "FC",
+    "province_name": "Forlì-Cesena",
+    "address": "Via della Badia, angolo via del Cerreto, 61049 Urbania (Pesaro Urbino)",
+    "postal_code": "61049",
     "source_url": "https://www.eurospin.it/punti-vendita/",
     "status": "active"
   },
