@@ -844,7 +844,7 @@
     "store_name": "Sannazzaro de Burgondi",
     "province_code": "PV",
     "province_name": "Pavia",
-    "address": "{'addressId': 1437639, 'addressTypeId': 9, 'addressType': '', 'zoneId': -1, 'active': 1, 'deliveryAddressId': 1437639, 'shippingAddressId': 1437639, 'addressName': 'Basko Via Loreto, Sannazzaro de Burgondi', 'address1': 'Via Loreto ', 'address2': '', 'addressNumber': '82', 'city': 'Sannazzaro de Burgondi', 'postalcode': '27039', 'floor': '', 'doorbellName': '', 'province': 'PV', 'apartmentNumber': '', 'maxDistance': 0.4, 'country': {'countryId': 1, 'name': 'Italia', 'iso': 'IT', 'codInt': ''}, 'doorbellNumber': '', 'referencePhoneNumber': '', 'referenceMobileNumber': '', 'referenceEMail': '', 'addressNote': '', 'ztl': None, 'elevator': None, 'countryId': '1'}",
+    "address": "{'addressId': 1437639, 'addressTypeId': 9, 'addressType': '', 'zoneId': -1, 'active': 1, 'deliveryAddressId': 1437639, 'shippingAddressId': 1437639, 'addressName': 'Basko Via Loreto, Sannazzaro de Burgondi', 'address1': 'Via Loreto ', 'address2': '', 'addressNumber': '82', 'city': 'Sannazzaro de Burgondi', 'postalcode': '27039', 'floor': '', 'doorbellName': '', 'province': 'PV', 'apartmentNumber': '', 'maxDistance': 0.4, 'codInt': '486', 'country': {'countryId': 1, 'name': 'Italia', 'iso': 'IT', 'codInt': ''}, 'doorbellNumber': '', 'referencePhoneNumber': '', 'referenceMobileNumber': '', 'referenceEMail': '', 'addressNote': '', 'ztl': None, 'elevator': None, 'countryId': '1'}",
     "postal_code": "27039",
     "source_url": "https://www.basko.it/supermercati",
     "status": "active"
@@ -11101,6 +11101,16 @@
   },
   {
     "brand": "Eurospin",
+    "store_name": "Roccacasale - Strada Statale 17",
+    "province_code": "FC",
+    "province_name": "Forlì-Cesena",
+    "address": "Strada Statale 17 Km. 91,000, 67030 Roccacasale (L'Aquila)",
+    "postal_code": "67030",
+    "source_url": "https://www.eurospin.it/punti-vendita/",
+    "status": "active"
+  },
+  {
+    "brand": "Eurospin",
     "store_name": "L'Aquila - Strada Statale 17 ovest",
     "province_code": "FC",
     "province_name": "Forlì-Cesena",
@@ -11806,6 +11816,16 @@
     "province_name": "Forlì-Cesena",
     "address": "Via Felice Pioli, 1, 54011 Aulla (Massa-Carrara)",
     "postal_code": "54011",
+    "source_url": "https://www.eurospin.it/punti-vendita/",
+    "status": "active"
+  },
+  {
+    "brand": "Eurospin",
+    "store_name": "Foligno - Via Fiamenga",
+    "province_code": "FC",
+    "province_name": "Forlì-Cesena",
+    "address": "Via Fiamenga, 06034 Foligno (Perugia)",
+    "postal_code": "06034",
     "source_url": "https://www.eurospin.it/punti-vendita/",
     "status": "active"
   },
