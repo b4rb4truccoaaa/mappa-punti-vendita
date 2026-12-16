@@ -162,6 +162,16 @@
   {
     "brand": "Carrefour",
     "store_name": "Carrefour",
+    "province_code": "AL",
+    "province_name": "Alessandria",
+    "address": "Una rivista di viaggi ha pubblicato un articolo sul suo sito web sui nuovi corsi online proposti da una scuola di lingue, al fine di migliorare le esperienze di viaggio all’estero. I post del blog della scuola vengono inseriti direttamente in fondo alla pagina e selezionati in base alla posizione approssimativa dell’utente (ad esempio, i post del blog che illustrano l’offerta formativa del corso per lingue diverse da quella del paese in cui si trova l’utente).",
+    "postal_code": "",
+    "source_url": "https://www.carrefour.it/punti-vendita",
+    "status": "active"
+  },
+  {
+    "brand": "Carrefour",
+    "store_name": "Carrefour",
     "province_code": "AO",
     "province_name": "Aosta",
     "address": "/volantino/supermercato-carrefour-express-aosta-corso-26-febbraio-10/4473",
@@ -536,6 +546,16 @@
     "province_name": "Asti",
     "address": "14100",
     "postal_code": "14100",
+    "source_url": "https://www.carrefour.it/punti-vendita",
+    "status": "active"
+  },
+  {
+    "brand": "Carrefour",
+    "store_name": "Carrefour",
+    "province_code": "BA",
+    "province_name": "Bari",
+    "address": "Clarity est un outil d'analyse comportementale qui permet de comprendre l'interaction des utilisateurs avec un site Web ou une application, notamment via l'utilisation de Session Replay.",
+    "postal_code": "",
     "source_url": "https://www.carrefour.it/punti-vendita",
     "status": "active"
   },
@@ -1072,6 +1092,16 @@
   {
     "brand": "Carrefour",
     "store_name": "Carrefour",
+    "province_code": "CE",
+    "province_name": "Caserta",
+    "address": "10361",
+    "postal_code": "10361",
+    "source_url": "https://www.carrefour.it/punti-vendita",
+    "status": "active"
+  },
+  {
+    "brand": "Carrefour",
+    "store_name": "Carrefour",
     "province_code": "CH",
     "province_name": "Chieti",
     "address": "/volantino/supermercato-carrefour-express-atessa-via-iv-novembre-4/4568",
@@ -1326,6 +1356,16 @@
     "province_name": "Cremona",
     "address": "/volantino/supermercato-carrefour-market-cremona-via-san-tommaso-11/5179",
     "postal_code": "26100",
+    "source_url": "https://www.carrefour.it/punti-vendita",
+    "status": "active"
+  },
+  {
+    "brand": "Carrefour",
+    "store_name": "Carrefour",
+    "province_code": "EN",
+    "province_name": "Enna",
+    "address": "ARMIS digitalise la communication de proximité des enseignes physiques pour générer du trafic en magasin via le média internet. Elle vise à fournir à l’ensemble des enseignes physiques des solutions technologiques pour tirer le meilleur parti de leur clientèle de proximité par le biais d'un dispositif publicitaire en ligne.",
+    "postal_code": "",
     "source_url": "https://www.carrefour.it/punti-vendita",
     "status": "active"
   },
@@ -2862,6 +2902,16 @@
   {
     "brand": "Carrefour",
     "store_name": "Carrefour",
+    "province_code": "IS",
+    "province_name": "Isernia",
+    "address": "This domain is owned by Facebook, which is the world's largest social networking service. As a third party host provider, it mostly collects data on the interests of users via widgets such as the 'Like' button found on many websites. This is used to serve targeted advertising to its users when logged into its services. In 2014 it also started serving up behaviourally targeted advertising on other websites, similar to most dedicated online marketing companies.",
+    "postal_code": "",
+    "source_url": "https://www.carrefour.it/punti-vendita",
+    "status": "active"
+  },
+  {
+    "brand": "Carrefour",
+    "store_name": "Carrefour",
     "province_code": "LC",
     "province_name": "Lecco",
     "address": "/volantino/supermercato-carrefour-express-dervio-via-matteotti-61/3494",
@@ -3984,6 +4034,16 @@
     "store_name": "Carrefour",
     "province_code": "MI",
     "province_name": "Milano",
+    "address": "/volantino/supermercato-carrefour-express-milano-via-darwin-2/5194",
+    "postal_code": "20143",
+    "source_url": "https://www.carrefour.it/punti-vendita",
+    "status": "active"
+  },
+  {
+    "brand": "Carrefour",
+    "store_name": "Carrefour",
+    "province_code": "MI",
+    "province_name": "Milano",
     "address": "/volantino/supermercato-carrefour-express-milano-via-darwin-n2/1398",
     "postal_code": "20100",
     "source_url": "https://www.carrefour.it/punti-vendita",
@@ -4175,6 +4235,16 @@
     "province_code": "MI",
     "province_name": "Milano",
     "address": "/volantino/supermercato-carrefour-express-milano-via-lomazzo-41/3688",
+    "postal_code": "20154",
+    "source_url": "https://www.carrefour.it/punti-vendita",
+    "status": "active"
+  },
+  {
+    "brand": "Carrefour",
+    "store_name": "Carrefour",
+    "province_code": "MI",
+    "province_name": "Milano",
+    "address": "/volantino/supermercato-carrefour-express-milano-via-lomazzo-41/5193",
     "postal_code": "20154",
     "source_url": "https://www.carrefour.it/punti-vendita",
     "status": "active"
@@ -5256,6 +5326,16 @@
     "province_name": "Novara",
     "address": "/volantino/supermercato-carrefour-market-oleggio-via-sempione-31/3806",
     "postal_code": "28047",
+    "source_url": "https://www.carrefour.it/punti-vendita",
+    "status": "active"
+  },
+  {
+    "brand": "Carrefour",
+    "store_name": "User-provided data",
+    "province_code": "OR",
+    "province_name": "Oristano",
+    "address": "The information you may have provided by way of declaration via a form (e.g. feedback, a comment) or when creating an account (e.g. your age, your occupation).",
+    "postal_code": "",
     "source_url": "https://www.carrefour.it/punti-vendita",
     "status": "active"
   },
@@ -7582,6 +7662,16 @@
   {
     "brand": "Carrefour",
     "store_name": "Carrefour",
+    "province_code": "SS",
+    "province_name": "Sassari",
+    "address": "ss",
+    "postal_code": "",
+    "source_url": "https://www.carrefour.it/punti-vendita",
+    "status": "active"
+  },
+  {
+    "brand": "Carrefour",
+    "store_name": "Carrefour",
     "province_code": "SU",
     "province_name": "Sud Sardegna",
     "address": "/volantino/ipermercato-carrefour-iper-san-sperate-strada-statale-131-km-15600/1571",
@@ -9287,6 +9377,16 @@
     "address": "/volantino/supermercato-carrefour-market-tarquinia-via-aldo-moro-snc/5098",
     "postal_code": "01016",
     "source_url": "https://www.carrefour.it/punti-vendita",
+    "status": "active"
+  },
+  {
+    "brand": "Conad",
+    "store_name": "Conad",
+    "province_code": "SS",
+    "province_name": "Sassari",
+    "address": "ss",
+    "postal_code": "",
+    "source_url": "https://www.conad.it/negozi-e-volantini",
     "status": "active"
   },
   {
