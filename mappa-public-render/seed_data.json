@@ -1661,6 +1661,16 @@
   },
   {
     "brand": "Eurospin",
+    "store_name": "Bari - Via Liuzzi",
+    "province_code": "FC",
+    "province_name": "Forlì-Cesena",
+    "address": "Via Liuzzi, 70131 Bari (Bari)",
+    "postal_code": "70131",
+    "source_url": "https://www.eurospin.it/punti-vendita/",
+    "status": "active"
+  },
+  {
+    "brand": "Eurospin",
     "store_name": "Ponte Galeria - Via Lorenzo Allievi",
     "province_code": "FC",
     "province_name": "Forlì-Cesena",
@@ -2516,6 +2526,16 @@
     "province_name": "Forlì-Cesena",
     "address": "Via Valdambrini angolo Via Calabria, 00058 Santa Marinella (Roma)",
     "postal_code": "00058",
+    "source_url": "https://www.eurospin.it/punti-vendita/",
+    "status": "active"
+  },
+  {
+    "brand": "Eurospin",
+    "store_name": "Benevento - Via Valfortore",
+    "province_code": "FC",
+    "province_name": "Forlì-Cesena",
+    "address": "Via Valfortore n.12, 82100 Benevento (Benevento)",
+    "postal_code": "82100",
     "source_url": "https://www.eurospin.it/punti-vendita/",
     "status": "active"
   },
