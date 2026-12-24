@@ -1751,6 +1751,16 @@
   },
   {
     "brand": "Eurospin",
+    "store_name": "Castellaneta - Via Mastrobuono",
+    "province_code": "FC",
+    "province_name": "Forlì-Cesena",
+    "address": "Via Mastrobuono, 74011 Castellaneta (Taranto)",
+    "postal_code": "74011",
+    "source_url": "https://www.eurospin.it/punti-vendita/",
+    "status": "active"
+  },
+  {
+    "brand": "Eurospin",
     "store_name": "Molfetta - Via Mezzina",
     "province_code": "FC",
     "province_name": "Forlì-Cesena",
@@ -4316,16 +4326,6 @@
     "province_name": "Taranto",
     "address": "Loc.piana S.ta Liberata",
     "postal_code": "67031",
-    "source_url": "https://www.mdspa.it/punti-vendita",
-    "status": "active"
-  },
-  {
-    "brand": "MD",
-    "store_name": "MD",
-    "province_code": "TE",
-    "province_name": "Teramo",
-    "address": "LOCALITA’ CAMPO A MARE (S.S. 150)/VIA SALARA SNC",
-    "postal_code": "64026",
     "source_url": "https://www.mdspa.it/punti-vendita",
     "status": "active"
   }
