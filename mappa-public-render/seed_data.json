@@ -41,16 +41,6 @@
   },
   {
     "brand": "Eurospin",
-    "store_name": "S. Bartolomeo al Mare - Via Lungomare delle Nazioni",
-    "province_code": "AL",
-    "province_name": "Alessandria",
-    "address": "Via Lungomare delle Nazioni 2, 18016 S. Bartolomeo al Mare (Imperia)",
-    "postal_code": "18016",
-    "source_url": "https://www.eurospin.it/punti-vendita/",
-    "status": "active"
-  },
-  {
-    "brand": "Eurospin",
     "store_name": "Francavilla al Mare - Via Nazionale Adriatica Nord",
     "province_code": "AL",
     "province_name": "Alessandria",
